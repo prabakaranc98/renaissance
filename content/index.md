@@ -1,14 +1,21 @@
 ---
 title: Renaissance
-dek: A focused spine for learning and building AI in 2027.
+dek: One hub to self-learn, study, teach, and showcase work around AI.
 kicker: Overview
-kind: spine
+kind: hub
 date: 27 Dec 2026
 ---
 
-Renaissance is the place to keep the essential work together: five courses, a short reading list, notes from self-lectures, and later the problems, research, and experiments that grow out of them.
+Renaissance is the central place for this work. The six courses are interconnected. A paper read in seminar can change a lecture. A lecture can become a note. A note can become something shown in public.
 
-The personal curriculum stays elsewhere. This site is smaller on purpose. It holds what is in focus now.
+The personal curriculum stays elsewhere. This hub holds what is in focus now, and the rooms around it.
+
+## What happens here
+
+- Self-learn: take a course slowly, one week at a time.
+- Study: read the papers and books the week actually needs.
+- Teach: give the lecture back in writing, and later in an open seminar.
+- Showcase: keep the finished notes, explanations, and later builds where they can be seen.
 
 ## How a week works
 
@@ -19,20 +26,25 @@ A week is about 3 hours 30 minutes of self-lecturing. The test is simple: can th
 3. Give the lecture back in writing.
 4. Record what is still unclear, and the next question.
 
-## Five core courses
+## Six interconnected courses
 
 <ul class="rows">
   <li><a href="/courses/deep-learning-and-rl/">Deep Learning and RL for AI</a><span>In study. How deep learning and reinforcement learning evolved into frontier AI.</span></li>
   <li><a href="/courses/math-for-ai/">Math for AI</a><span>The mathematics needed to read and reason about modern learning systems.</span></li>
   <li><a href="/courses/verification-and-formalization/">Verification and Formalization in AI</a><span>How to make a claim precise, and how to know a system did what it should.</span></li>
   <li><a href="/courses/systems-for-ai/">Systems for AI</a><span>Compute, memory, training, serving, and the cost of a real run.</span></li>
-  <li><a href="/courses/interaction-incentives-emergence/">Interaction, Incentives, and Emergence</a><span>Swarms, mechanism design, and complexity, held as one course.</span></li>
+  <li><a href="/courses/swarms-and-mechanism-design/">Swarms and Mechanism Design</a><span>Local rules, many agents, and the incentives that decide what they do.</span></li>
+  <li><a href="/courses/complexity-science-and-emergence/">Complexity Science and Emergence</a><span>Wholes whose behavior is not a simple sum of the parts.</span></li>
 </ul>
+
+No course stands alone. Math is the language. Systems set the cost. Verification asks whether a claim is true. Swarms and mechanism design ask what happens when many agents meet. Complexity asks what appears only in the whole. Deep Learning and RL is where those questions become learning systems that act.
 
 ## In focus now
 
-Start with [Deep Learning and RL, week one](/courses/deep-learning-and-rl/week-1/). The other four courses already have an overview and a week-one brief, so the next course can begin without rebuilding the map.
+Start with [Deep Learning and RL, week one](/courses/deep-learning-and-rl/week-1/). The other five courses already have an overview and a week-one brief.
+
+The first [open seminar](/seminar/) is a close reading of one paper from that week. Finished lecture notes and seminar notes will go to [Showcase](/showcase/).
 
 ## Later rooms
 
-[Problems, research, and experiments](/later/) are named here so they are not forgotten. They stay empty until a course produces a real question worth building.
+[Problems, research, and experiments](/later/) stay named so they are not forgotten. They fill when a course or seminar produces a real question worth building.

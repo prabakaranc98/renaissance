@@ -18,8 +18,10 @@ SITE = ROOT / "site"
 NAV = [
     ("Overview", "/"),
     ("Courses", "/courses/"),
+    ("Seminar", "/seminar/"),
     ("Reading", "/reading/"),
     ("Notes", "/notes/"),
+    ("Showcase", "/showcase/"),
     ("Later", "/later/"),
 ]
 
@@ -150,8 +152,8 @@ def layout(meta: dict[str, str], body_html: str, url: str) -> str:
   </main>
   <footer class="footer">
     <div class="wide">
-      <p>Renaissance is the spine for learning and building AI in 2027.</p>
-      <p class="quiet">Courses, reading, notes, and later problems, research, and experiments.</p>
+      <p>Renaissance is the hub for learning, studying, teaching, and showing AI work in 2027.</p>
+      <p class="quiet">Courses, seminar, reading, notes, showcase, and later problems, research, and experiments.</p>
     </div>
   </footer>
 </body>

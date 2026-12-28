@@ -1,6 +1,6 @@
 # Renaissance
 
-Renaissance is a focused spine for learning and building AI in 2027. It holds five core courses, a short reading list, notes from self-lectures, and later rooms for problems, research, and experiments.
+Renaissance is the central hub to self-learn, study, teach, and showcase work around AI in 2027. It holds six interconnected courses, an open paper seminar, a short reading list, notes, a showcase, and later rooms for problems, research, and experiments.
 
 The personal curriculum is not copied here.
 
@@ -10,9 +10,16 @@ The personal curriculum is not copied here.
 2. Math for AI
 3. Verification and Formalization in AI
 4. Systems for AI
-5. Interaction, Incentives, and Emergence
+5. Swarms and Mechanism Design
+6. Complexity Science and Emergence
 
 Each course has an overview and a week-one self-lecture of about 3 hours 30 minutes. Deep Learning and RL is the course in active study.
+
+## Other rooms
+
+- Seminar: open paper reading, starting with the Atari deep RL paper
+- Showcase: finished notes and later builds
+- Notes: lecture and seminar notes in one's own words
 
 ## Run locally
 

@@ -12,7 +12,7 @@ The organizing question is historical and mechanistic: how did these fields evol
 
 ## Why this course belongs here
 
-Without this course, the other four stay abstract. Math explains the objects. Systems explain the cost. Verification asks whether a claim is true. Interaction asks what happens when many agents and incentives meet. This course is where those questions show up as learning systems that act.
+Without this course, the other five stay abstract. Math explains the objects. Systems explain the cost. Verification asks whether a claim is true. Swarms and mechanism design ask what happens when many agents and incentives meet. Complexity asks what appears only at the level of the whole. This course is where those questions show up as learning systems that act.
 
 ## Arc
 
@@ -33,4 +33,5 @@ Without this course, the other four stay abstract. Math explains the objects. Sy
 - Math for AI supplies the language of vectors, probability, and optimization.
 - Systems for AI explains why a method that works on paper may fail at scale.
 - Verification asks whether a reported gain is a real change in behavior.
-- Interaction asks what happens when the learner is one agent among many.
+- Swarms and Mechanism Design asks what happens when the learner is one agent among many.
+- Complexity Science and Emergence asks what behavior belongs to the whole system.

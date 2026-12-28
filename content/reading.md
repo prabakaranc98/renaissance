@@ -6,7 +6,7 @@ kind: library
 date: 27 Dec 2026
 ---
 
-This is not the personal library. It is the working set for the five courses. Every link was checked against the source page.
+This is not the personal library. It is the working set for the six courses and the seminar. Every link was checked against the source page.
 
 ## Deep Learning and RL
 
@@ -30,8 +30,11 @@ This is not the personal library. It is the working set for the five courses. Ev
 
 - [FlashAttention](https://arxiv.org/abs/2205.14135). Dao et al., 2022. Why memory movement, not only FLOPs, decides what a model can do.
 
-## Interaction, Incentives, and Emergence
+## Swarms and Mechanism Design
 
 - [Flocks, Herds, and Schools](https://red3d.com/cwr/papers/1987/boids.html). Reynolds, 1987. Local rules that produce flocking.
 - [CS364A lecture notes](https://timroughgarden.org/f13/f13.html). Roughgarden. Mechanism design and the price of anarchy.
+
+## Complexity Science and Emergence
+
 - [Introduction to Complexity](https://www.complexityexplorer.org/courses/165-introduction-to-complexity). Mitchell, Santa Fe Institute. A first map of complex systems.
