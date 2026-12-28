@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Week one · Renaissance</title>
+  <meta name="description" content="A 3.5 hour self-lecture on one training step and why systems choices change a claim.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700&family=Newsreader:opsz,wght@6..72,400;6..72,600&family=Young+Serif&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../../../assets/site.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="header wide">
+    <a class="wordmark" href="../../../">Renaissance</a>
+    <nav class="nav" aria-label="Primary">
+      <a href="../../../">Overview</a>
+<a href="../../../courses/" class="here">Courses</a>
+<a href="../../../reading/">Reading</a>
+<a href="../../../notes/">Notes</a>
+<a href="../../../later/">Later</a>
+    </nav>
+  </header>
+  <main id="main" class="wide shell split">
+    <aside class="split-s">
+      <div class="facts">
+        <p class="fx-s">Systems for AI</p>
+        <p>week</p>
+        <p><time>27 Dec 2026</time></p>
+      </div>
+    </aside>
+    <article class="split-m piece">
+      <p class="kicker">Systems for AI · week · 27 Dec 2026</p>
+      <header class="head">
+        <h1>Week one</h1>
+        <p class="lede">A 3.5 hour self-lecture on one training step and why systems choices change a claim.</p>
+      </header>
+      <div class="body">
+        <h2 id="the-weeks-question">The week's question</h2>
+<p>What actually happens in one training step, and why can two runs of the "same" method be different experiments?</p>
+<h2 id="what-this-week-covers">What this week covers</h2>
+<p>A training step is not only a gradient. Data must be loaded. Activations and parameters must sit in memory. The device must move tensors between slower and faster memory. The update must be written back. If the sequence is long, attention can become a memory problem before it is an arithmetic problem.</p>
+<p>FlashAttention is the week-one systems paper because it makes that point cleanly: exact attention can be faster when the algorithm is written around GPU memory movement, not only around FLOPs.</p>
+<p>The lecture should also name the path after training: a served model has latency, batching, and cost. A reported quality number without the budget is incomplete.</p>
+<h2 id="timed-lecture">Timed lecture</h2>
+<ul>
+<li>20 min: before-note. Write the current picture of how a model is trained and served.</li>
+<li>50 min: draw one training step: data, forward pass, loss, backward pass, update, memory.</li>
+<li>50 min: read FlashAttention closely enough to explain HBM, SRAM, and why IO matters.</li>
+<li>40 min: list the systems facts that can change an experimental claim: batch size, sequence length, precision, hardware, and inference budget.</li>
+<li>30 min: lecture back in writing.</li>
+</ul>
+<h2 id="what-must-be-understood-to-give-the-lecture">What must be understood to give the lecture</h2>
+<ul>
+<li>Training is a pipeline, not a single equation.</li>
+<li>Memory hierarchy can dominate runtime.</li>
+<li>A quality claim needs the systems budget that produced it.</li>
+</ul>
+<h2 id="readings">Readings</h2>
+<ul>
+<li><a href="https://arxiv.org/abs/2205.14135">FlashAttention: Fast and Memory-Efficient Exact Attention with IO-Awareness</a>.</li>
+</ul>
+<h2 id="self-lecture-prompts">Self-lecture prompts</h2>
+<ol>
+<li>Name the stages of one training step.</li>
+<li>Why can attention be limited by memory movement?</li>
+<li>What systems facts should accompany a reported model score?</li>
+<li>How does serving differ from training?</li>
+</ol>
+<h2 id="written-check">Written check</h2>
+<p>Draw one training step and one serving request. Under each, write the resource that can become the bottleneck. File the note in <a href="../../../notes/">Notes</a>.</p>
+      </div>
+    </article>
+  </main>
+  <footer class="footer">
+    <div class="wide">
+      <p>Renaissance is the spine for learning and building AI in 2027.</p>
+      <p class="quiet">Courses, reading, notes, and later problems, research, and experiments.</p>
+    </div>
+  </footer>
+</body>
+</html>

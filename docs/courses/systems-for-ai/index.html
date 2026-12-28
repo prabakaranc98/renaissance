@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Systems for AI · Renaissance</title>
+  <meta name="description" content="Compute, memory, training, serving, and the cost of a real run.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700&family=Newsreader:opsz,wght@6..72,400;6..72,600&family=Young+Serif&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../../assets/site.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="header wide">
+    <a class="wordmark" href="../../">Renaissance</a>
+    <nav class="nav" aria-label="Primary">
+      <a href="../../">Overview</a>
+<a href="../../courses/" class="here">Courses</a>
+<a href="../../reading/">Reading</a>
+<a href="../../notes/">Notes</a>
+<a href="../../later/">Later</a>
+    </nav>
+  </header>
+  <main id="main" class="wide shell split">
+    <aside class="split-s">
+      <div class="facts">
+        <p class="fx-s">Course 4</p>
+        <p>course</p>
+        <p><time>27 Dec 2026</time></p>
+      </div>
+    </aside>
+    <article class="split-m piece">
+      <p class="kicker">Course 4 · course · 27 Dec 2026</p>
+      <header class="head">
+        <h1>Systems for AI</h1>
+        <p class="lede">Compute, memory, training, serving, and the cost of a real run.</p>
+      </header>
+      <div class="body">
+        <p>This course is about the machines and software that make AI possible. A method that works in a notebook can fail when memory, bandwidth, batching, or serving cost become the real constraint.</p>
+<h2 id="why-this-course-belongs-here">Why this course belongs here</h2>
+<p>Deep learning and RL now happen at a scale where systems choices change the scientific claim. A longer context, a larger batch, or a faster attention kernel can decide whether an experiment is even runnable. Evaluation also depends on systems: latency, throughput, and the budget under which a model was measured.</p>
+<h2 id="arc">Arc</h2>
+<ol>
+<li>The path of one training step: data, compute, memory, update.</li>
+<li>Why memory movement often matters more than peak FLOPs.</li>
+<li>Parallel training and the cost of communication.</li>
+<li>Inference and serving.</li>
+<li>Measurement: what a systems claim has to report.</li>
+</ol>
+<h2 id="week-one">Week one</h2>
+<p><a href="../../courses/systems-for-ai/week-1/">Week one</a> follows one training step from data to update, and asks why systems choices change what an experiment can claim.</p>
+<h2 id="connections">Connections</h2>
+<ul>
+<li>Deep Learning and RL supplies the workloads.</li>
+<li>Math for AI helps read complexity and memory arguments.</li>
+<li>Verification asks whether a speedup preserved the model's behavior.</li>
+<li>Interaction appears later, when many agents or users share a system.</li>
+</ul>
+      </div>
+    </article>
+  </main>
+  <footer class="footer">
+    <div class="wide">
+      <p>Renaissance is the spine for learning and building AI in 2027.</p>
+      <p class="quiet">Courses, reading, notes, and later problems, research, and experiments.</p>
+    </div>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Week one · Renaissance</title>
+  <meta name="description" content="A 3.5 hour self-lecture on what a model is as a mathematical object.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700&family=Newsreader:opsz,wght@6..72,400;6..72,600&family=Young+Serif&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../../../assets/site.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="header wide">
+    <a class="wordmark" href="../../../">Renaissance</a>
+    <nav class="nav" aria-label="Primary">
+      <a href="../../../">Overview</a>
+<a href="../../../courses/" class="here">Courses</a>
+<a href="../../../reading/">Reading</a>
+<a href="../../../notes/">Notes</a>
+<a href="../../../later/">Later</a>
+    </nav>
+  </header>
+  <main id="main" class="wide shell split">
+    <aside class="split-s">
+      <div class="facts">
+        <p class="fx-s">Math for AI</p>
+        <p>week</p>
+        <p><time>27 Dec 2026</time></p>
+      </div>
+    </aside>
+    <article class="split-m piece">
+      <p class="kicker">Math for AI · week · 27 Dec 2026</p>
+      <header class="head">
+        <h1>Week one</h1>
+        <p class="lede">A 3.5 hour self-lecture on what a model is as a mathematical object.</p>
+      </header>
+      <div class="body">
+        <h2 id="the-weeks-question">The week's question</h2>
+<p>What mathematical objects is a modern AI model made of, and which questions sit under training, generalization, and decision making?</p>
+<h2 id="what-this-week-covers">What this week covers</h2>
+<p>A model, in the first lecture, is a parameterized function. Inputs become vectors. Parameters are arrays of numbers. Training changes those numbers to reduce a loss. Prediction is evaluation of the function. Decision making adds a further question: which action should follow from the prediction, and under what uncertainty.</p>
+<p>The week stays with three families:</p>
+<ul>
+<li>Linear algebra: vectors, matrices, and why representations live in spaces.</li>
+<li>Probability: a model often returns a distribution, not a single fact.</li>
+<li>Optimization: learning is a search over parameters, guided by a gradient.</li>
+</ul>
+<p>Generalization is named, not solved. A low training loss is not the same as a true claim about new cases.</p>
+<h2 id="timed-lecture">Timed lecture</h2>
+<ul>
+<li>20 min: before-note. Write what a model, a loss, and a probability currently mean.</li>
+<li>60 min: vectors, matrices, and linear maps. Use Mathematics for Machine Learning, chapters 2 and 3, as the anchor.</li>
+<li>50 min: probability and expectation. Chapter 6 of the same book.</li>
+<li>40 min: gradients and the idea of continuous optimization. Chapter 7.</li>
+<li>20 min: connect the three families to one learning system: input, representation, loss, update.</li>
+<li>20 min: lecture back in writing.</li>
+</ul>
+<h2 id="what-must-be-understood-to-give-the-lecture">What must be understood to give the lecture</h2>
+<ul>
+<li>A vector is not just a list; it is a point in a space where distance and direction matter.</li>
+<li>A probabilistic model states uncertainty, not only a guess.</li>
+<li>A gradient says how the loss changes if a parameter moves a little.</li>
+<li>Training, generalization, and decision making are different questions.</li>
+</ul>
+<h2 id="readings">Readings</h2>
+<ul>
+<li><a href="https://mml-book.com">Mathematics for Machine Learning</a>, chapters 2, 3, 6, and 7.</li>
+</ul>
+<h2 id="self-lecture-prompts">Self-lecture prompts</h2>
+<ol>
+<li>What is a representation, in mathematical language?</li>
+<li>Why does a classifier often output probabilities?</li>
+<li>What does a gradient descent step actually change?</li>
+<li>Why can a model fit the training data and still fail?</li>
+</ol>
+<h2 id="written-check">Written check</h2>
+<p>Write one page that defines model, loss, gradient, and generalization, then says how they meet in one training step. File it in <a href="../../../notes/">Notes</a>.</p>
+      </div>
+    </article>
+  </main>
+  <footer class="footer">
+    <div class="wide">
+      <p>Renaissance is the spine for learning and building AI in 2027.</p>
+      <p class="quiet">Courses, reading, notes, and later problems, research, and experiments.</p>
+    </div>
+  </footer>
+</body>
+</html>
