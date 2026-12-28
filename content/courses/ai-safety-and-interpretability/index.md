@@ -28,6 +28,6 @@ A model can score well and still pursue the wrong thing. A check can pass and st
 
 - Deep Learning and RL produces the systems whose objectives and internals have to be examined.
 - Math for AI supplies the language of objectives, directions, and features.
-- Verification and Formalization asks how a safety claim would be specified and checked.
+- Verification, Neurosymbolics, and Formalization asks how a safety claim would be specified and checked.
 - Systems for AI decides whether an oversight or interpretability check can actually be run.
 - Swarms, Mechanism Design, and Emergence asks how harm and unread behavior can appear only when many parts interact.

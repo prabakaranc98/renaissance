@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Week one · Renaissance</title>
-  <meta name="description" content="A 3.5 hour self-lecture on the difference between a score and a verified claim.">
+  <meta name="description" content="A 3.5 hour self-lecture on scores, specifications, and where symbols enter.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700&family=Newsreader:opsz,wght@6..72,400;6..72,600&family=Young+Serif&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
@@ -17,6 +17,7 @@
     <nav class="nav" aria-label="Primary">
       <a href="../../../">Overview</a>
 <a href="../../../courses/" class="here">Courses</a>
+<a href="../../../mini/">Mini</a>
 <a href="../../../seminar/">Seminar</a>
 <a href="../../../reading/">Reading</a>
 <a href="../../../notes/">Notes</a>
@@ -27,20 +28,20 @@
   <main id="main" class="wide shell split">
     <aside class="split-s">
       <div class="facts">
-        <p class="fx-s">Verification and Formalization</p>
+        <p class="fx-s">Verification, Neurosymbolics, and Formalization</p>
         <p>week</p>
         <p><time>27 Dec 2026</time></p>
       </div>
     </aside>
     <article class="split-m piece">
-      <p class="kicker">Verification and Formalization · week · 27 Dec 2026</p>
+      <p class="kicker">Verification, Neurosymbolics, and Formalization · week · 27 Dec 2026</p>
       <header class="head">
         <h1>Week one</h1>
-        <p class="lede">A 3.5 hour self-lecture on the difference between a score and a verified claim.</p>
+        <p class="lede">A 3.5 hour self-lecture on scores, specifications, and where symbols enter.</p>
       </header>
       <div class="body">
         <h2 id="the-weeks-question">The week's question</h2>
-<p>What has to be true before one can say that an AI system did what it was supposed to do?</p>
+<p>What has to be true before one can say that an AI system did what it was supposed to do, and where would a symbolic rule help make that claim precise?</p>
 <h2 id="what-this-week-covers">What this week covers</h2>
 <p>A score on a benchmark is evidence of one kind. It is not yet a specification, and it is not yet a proof. Week one separates four layers:</p>
 <ul>
@@ -49,42 +50,43 @@
 <li>Check: a test, evaluation, monitor, or proof aimed at that statement.</li>
 <li>Failure: the ways a system can satisfy the check and still miss the intent.</li>
 </ul>
-<p>Concrete Problems in AI Safety is the AI anchor. It names wrong objectives, reward hacking, scalable oversight, unsafe exploration, and distribution shift. Lamport's Specifying Systems is the formal anchor: a specification is a written description of what a system is supposed to do.</p>
+<p>Lamport's Specifying Systems is the formal anchor: a specification is a written description of what a system is supposed to do. Neurosymbolic AI is the later join: learned models with symbolic knowledge and reasoning. Week one only needs the distinction. A network can predict. A symbol can state a constraint. Verification asks whether the combined system met the claim.</p>
 <h2 id="timed-lecture">Timed lecture</h2>
 <ul>
 <li>20 min: before-note. Write one claim about a model you have used, and what would convince you it is true.</li>
 <li>50 min: intent versus specification versus check. Read the opening of Specifying Systems, Part I, far enough to say what a specification is.</li>
-<li>50 min: Concrete Problems in AI Safety, the five accident problems.</li>
-<li>40 min: take one AI claim, such as "the model follows instructions," and split it into intent, specification, check, and likely failure.</li>
+<li>40 min: Neurosymbolic AI: The 3rd Wave, far enough to say what neurosymbolics is trying to join.</li>
+<li>40 min: take one AI claim, such as "the model follows instructions," and split it into intent, specification, check, likely failure, and one symbolic constraint.</li>
 <li>30 min: write the lecture back, including one claim that a benchmark cannot settle.</li>
 </ul>
 <h2 id="what-must-be-understood-to-give-the-lecture">What must be understood to give the lecture</h2>
 <ul>
 <li>A high score is not the same as a satisfied specification.</li>
-<li>Reward hacking is what happens when the check is easier to game than the intent is to meet.</li>
 <li>Formalization is useful even when a full proof is out of reach, because it forces the claim into the open.</li>
+<li>Neurosymbolics is the attempt to keep learned perception and symbolic constraint in one system.</li>
+<li>A symbolic rule helps only if the claim it states is the claim that was meant.</li>
 </ul>
 <h2 id="readings">Readings</h2>
 <ul>
-<li><a href="https://arxiv.org/abs/1606.06565">Concrete Problems in AI Safety</a>.</li>
 <li><a href="https://www.lamport.org/tla/book.html">Specifying Systems</a>, the idea of a specification and the start of Part I.</li>
+<li><a href="https://arxiv.org/abs/2012.05876">Neurosymbolic AI: The 3rd Wave</a>.</li>
 </ul>
 <h2 id="self-lecture-prompts">Self-lecture prompts</h2>
 <ol>
 <li>What is the difference between intent, specification, and check?</li>
-<li>Give an example of reward hacking in ordinary language.</li>
 <li>Why can a system pass tests and still be wrong in use?</li>
+<li>What does neurosymbolics try to join?</li>
 <li>What would a specification for an instruction-following model have to say?</li>
 </ol>
 <h2 id="written-check">Written check</h2>
-<p>Write one AI claim in three lines: the intent, the specification, and the check. Then write the failure the check would miss. File it in <a href="../../../notes/">Notes</a>.</p>
+<p>Write one AI claim in three lines: the intent, the specification, and the check. Then write one symbolic constraint that would make the claim sharper. File it in <a href="../../../notes/">Notes</a>.</p>
       </div>
     </article>
   </main>
   <footer class="footer">
     <div class="wide">
       <p>Renaissance is the hub for learning, studying, teaching, and showing AI work in 2027.</p>
-      <p class="quiet">Courses, seminar, reading, notes, showcase, and later problems, research, and experiments.</p>
+      <p class="quiet">Courses, mini courses, seminar, reading, notes, showcase, and later problems, research, and experiments.</p>
     </div>
   </footer>
 </body>

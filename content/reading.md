@@ -6,7 +6,7 @@ kind: library
 date: 27 Dec 2026
 ---
 
-This is not the personal library. It is the working set for the six courses and the seminar. Every link was checked against the source page.
+This is not the personal library. It is the working set for the six courses, the mini courses, and the seminar. Every link was checked against the source page.
 
 ## Deep Learning and RL
 
@@ -21,10 +21,15 @@ This is not the personal library. It is the working set for the six courses and 
 
 - [Mathematics for Machine Learning](https://mml-book.com). Deisenroth, Faisal, and Ong. Linear algebra, probability, and optimization for reading ML.
 
-## Verification and Formalization
+## Verification, Neurosymbolics, and Formalization
 
-- [Concrete Problems in AI Safety](https://arxiv.org/abs/1606.06565). Amodei et al., 2016. Wrong objectives, reward hacking, and scalable oversight.
 - [Specifying Systems](https://www.lamport.org/tla/book.html). Lamport. How to write what a system is supposed to do.
+- [Neurosymbolic AI: The 3rd Wave](https://arxiv.org/abs/2012.05876). Garcez and Lamb, 2020. Learning joined with symbolic knowledge and reasoning.
+
+## Mini courses
+
+- [Attention Is All You Need](https://arxiv.org/abs/1706.03762). Vaswani et al., 2017. The transformer sitting.
+- [Training language models to follow instructions with human feedback](https://arxiv.org/abs/2203.02155). Ouyang et al., 2022. The RLHF sitting.
 
 ## Systems for AI
 

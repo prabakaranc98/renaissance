@@ -28,6 +28,6 @@ Deep learning and RL papers speak in vectors, expectations, gradients, and objec
 
 - Deep Learning and RL uses this language constantly.
 - Systems for AI needs enough math to read a complexity or memory argument.
-- Verification and Formalization needs precise statements.
+- Verification, Neurosymbolics, and Formalization needs precise statements.
 - Swarms, Mechanism Design, and Emergence needs probability, incentives, and dynamics, not only networks.
 - AI Safety and Interpretability needs objectives, directions, and features.
