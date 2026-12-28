@@ -1,6 +1,6 @@
 # Renaissance
 
-Renaissance is the central hub to self-learn, study, teach, and showcase work around AI in 2027. It holds six interconnected courses, mini courses opened by demand, an open paper seminar, a short reading list, notes, a showcase, and later rooms for problems, research, and experiments.
+Renaissance is a hub for self-study, seminar, writing, and public work on AI in 2027. The rooms are arranged so that each effort informs the next: six interconnected courses, mini courses opened by demand, areas of focus for writing online, an open paper seminar, a short reading list, notes, a showcase, and later rooms for problems, research, and experiments.
 
 The personal curriculum is not copied here.
 
@@ -17,10 +17,11 @@ Each course has an overview and a week-one self-lecture of about 3 hours 30 minu
 
 ## Other rooms
 
-- Mini courses: shorter sittings opened when study creates a real need
-- Seminar: open paper reading, starting with the Atari deep RL paper
-- Showcase: finished notes and later builds
+- Mini courses: shorter sittings opened when study creates a need
+- Areas: open explorations for writing online in 2027
+- Seminar: open paper reading, beginning with the Atari deep RL paper
 - Notes: lecture and seminar notes in one's own words
+- Showcase: finished notes, essays, and later builds
 
 ## Run locally
 

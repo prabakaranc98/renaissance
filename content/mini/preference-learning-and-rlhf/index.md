@@ -1,12 +1,12 @@
 ---
 title: Preference Learning and RLHF
-dek: How language models are trained from human preference, and what that does not settle.
+dek: How language models are trained from human preference.
 kicker: Mini course
 kind: mini
 date: 27 Dec 2026
 ---
 
-This mini course exists because Deep Learning and RL now includes language models trained from human feedback. RLHF is preference learning plus reinforcement learning, not a replacement for the classical RL frame.
+This mini course exists because Deep Learning and RL now includes language models trained from human feedback. RLHF is preference learning joined to reinforcement learning. The classical RL frame remains.
 
 ## Why this is a mini course
 

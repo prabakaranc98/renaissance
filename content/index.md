@@ -1,30 +1,35 @@
 ---
 title: Renaissance
-dek: One hub to self-learn, study, teach, and showcase work around AI.
+dek: A hub for self-study, seminar, writing, and public work on AI.
 kicker: Overview
 kind: hub
 date: 27 Dec 2026
 ---
 
-Renaissance is the central place for this work. The six courses are interconnected. A paper read in seminar can change a lecture. A lecture can become a note. A note can become something shown in public.
+Renaissance holds six interconnected courses and the rooms around them. Study, seminar, notes, writing, and later work are arranged so that each effort informs the next.
 
-The personal curriculum stays elsewhere. This hub holds what is in focus now, and the rooms around it.
+The personal curriculum remains elsewhere.
 
-## What happens here
+## Practice
 
-- Self-learn: take a course slowly, one week at a time.
-- Study: read the papers and books the week actually needs.
-- Teach: give the lecture back in writing, and later in an open seminar.
-- Showcase: keep the finished notes, explanations, and later builds where they can be seen.
+- Self-learn: one course, one week at a time.
+- Study: the papers and books the week requires.
+- Teach: the lecture in writing, and later in open seminar.
+- Write: public work in the areas of focus for 2027.
+- Showcase: notes, essays, and builds that can stand alone.
 
-## How a week works
+## Reinforcement
 
-A week is about 3 hours 30 minutes of self-lecturing. The test is simple: can the lecture be given without looking, in one's own words, with the hard parts named?
+A course produces a lecture and a note. A paper that needs slower reading goes to seminar. A missing method opens a mini course. A question that belongs to an area is written online. Work that can stand alone goes to showcase. A question that can be built or tested goes to problems, research, or experiments, and then returns to study.
+
+## Week
+
+A week is about 3 hours 30 minutes of self-lecture. The lecture should be given without looking, in one's own words, with the difficult points named.
 
 1. Write a before-note of current understanding.
-2. Study the week's question, ideas, and few readings.
+2. Study the week's question, ideas, and readings.
 3. Give the lecture back in writing.
-4. Record what is still unclear, and the next question.
+4. Record what remains unclear, and the next question.
 
 ## Six interconnected courses
 
@@ -37,14 +42,24 @@ A week is about 3 hours 30 minutes of self-lecturing. The test is simple: can th
   <li><a href="/courses/ai-safety-and-interpretability/">AI Safety and Interpretability</a><span>How to ask whether a system is safe, and what it is doing inside.</span></li>
 </ul>
 
-No course stands alone. Math is the language. Systems set the cost. Verification, neurosymbolics, and formalization ask whether a claim is true, and how symbols can sit beside learning. Swarms, mechanism design, and emergence ask what appears when many parts interact. Safety and interpretability ask whether the system is safe, and what it is doing inside. Deep Learning and RL is where those questions become learning systems that act.
+## Areas of focus, 2027
 
-## In focus now
+Five [open explorations](/areas/) for writing online. They sit beside the courses.
 
-Start with [Deep Learning and RL, week one](/courses/deep-learning-and-rl/week-1/). The other five courses already have an overview and a week-one brief.
+<ul class="rows">
+  <li><a href="/areas/creative-technologist/">Creative Technologist</a><span>Making with technology as a creative material.</span></li>
+  <li><a href="/areas/philosophy-in-the-age-of-ai/">Philosophy in the Age of AI</a><span>Older questions, asked again now that machines write, decide, and act.</span></li>
+  <li><a href="/areas/forward-deployed/">Forward Deployed</a><span>Working inside a real problem until the outcome is owned.</span></li>
+  <li><a href="/areas/ai-for-discovery/">AI for Discovery</a><span>Using AI to find something that was not already known.</span></li>
+  <li><a href="/areas/writing-in-the-age-of-ai/">Writing in the Age of AI</a><span>What writing is for when a model can also produce fluent text.</span></li>
+</ul>
 
-The first [open seminar](/seminar/) is a close reading of one paper from that week. [Mini courses](/mini/) open when that study creates a shorter need, starting with transformers and RLHF. Finished lecture notes and seminar notes will go to [Showcase](/showcase/).
+## In focus
+
+Begin with [Deep Learning and RL, week one](/courses/deep-learning-and-rl/week-1/). The other five courses have an overview and a week-one brief.
+
+The first [seminar](/seminar/) is a close reading of one paper from that week. [Mini courses](/mini/) open when study creates a shorter need, beginning with transformers and RLHF. Finished notes go to [Showcase](/showcase/).
 
 ## Later rooms
 
-[Problems, research, and experiments](/later/) stay named so they are not forgotten. They fill when a course or seminar produces a real question worth building.
+[Problems, research, and experiments](/later/) open when a course, seminar, or area produces a question worth building.

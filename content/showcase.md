@@ -1,24 +1,23 @@
 ---
 title: Showcase
-dek: Finished notes, explanations, and later builds, kept where they can be seen.
+dek: Finished notes, essays, and later builds.
 kicker: Showcase
 kind: gallery
 date: 27 Dec 2026
 ---
 
-Showcase is the public face of the hub. Study happens in the courses and the seminar. What is clear enough to teach or show is kept here.
+Study occurs in the courses, seminar, and areas. Work that is clear enough to teach or show is kept here.
 
-Nothing is filed yet. The first pieces should come from real work, not from placeholders.
+Nothing is filed yet.
 
 ## What belongs here
 
-- A lecture note that can be read without the week page open.
-- A seminar note that says what a paper showed.
+- A lecture note that can be read without the week page.
+- A seminar note that states what a paper showed.
+- A piece from one of the [areas](/areas/) of focus for 2027.
 - Later, a problem, a research note, or an experiment with a result, including failure.
 
-## What does not belong here
-
-A draft that is still unclear. Those stay in [Notes](/notes/) until the lecture can be given without looking.
+Unfinished drafts remain in [Notes](/notes/).
 
 ## First expected pieces
 

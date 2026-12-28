@@ -6,7 +6,7 @@ kind: course
 date: 27 Dec 2026
 ---
 
-This course is the mathematical language under the other five. It is not a survey of every theorem in machine learning. It is the set of ideas required to read a paper, follow a derivation, and notice when a claim is underspecified.
+This course is the mathematical language under the other five: the ideas required to read a paper, follow a derivation, and notice when a claim is underspecified.
 
 ## Why this course belongs here
 

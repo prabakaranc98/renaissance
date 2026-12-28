@@ -6,7 +6,7 @@ kind: library
 date: 27 Dec 2026
 ---
 
-This is not the personal library. It is the working set for the six courses, the mini courses, and the seminar. Every link was checked against the source page.
+The working set for the six courses, the mini courses, the areas, and the seminar. The personal library remains elsewhere.
 
 ## Deep Learning and RL
 
@@ -40,6 +40,12 @@ This is not the personal library. It is the working set for the six courses, the
 - [Flocks, Herds, and Schools](https://red3d.com/cwr/papers/1987/boids.html). Reynolds, 1987. Local rules that produce flocking.
 - [CS364A lecture notes](https://timroughgarden.org/f13/f13.html). Roughgarden. Mechanism design and the price of anarchy.
 - [Introduction to Complexity](https://www.complexityexplorer.org/courses/165-introduction-to-complexity). Mitchell, Santa Fe Institute. A first map of complex systems.
+
+## Areas
+
+- [Computing Machinery and Intelligence](https://academic.oup.com/mind/article/LIX/236/433/986238). Turing, 1950. A starting text for philosophy in the age of AI.
+- [Highly accurate protein structure prediction with AlphaFold](https://www.nature.com/articles/s41586-021-03819-2). Jumper et al., 2021. One clear case of AI for discovery.
+- [On the Dangers of Stochastic Parrots](https://dl.acm.org/doi/10.1145/3442188.3445922). Bender et al., 2021. Fluent language is not the same as understanding or accountability.
 
 ## AI Safety and Interpretability
 

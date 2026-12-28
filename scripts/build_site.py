@@ -19,6 +19,7 @@ NAV = [
     ("Overview", "/"),
     ("Courses", "/courses/"),
     ("Mini", "/mini/"),
+    ("Areas", "/areas/"),
     ("Seminar", "/seminar/"),
     ("Reading", "/reading/"),
     ("Notes", "/notes/"),
@@ -153,8 +154,8 @@ def layout(meta: dict[str, str], body_html: str, url: str) -> str:
   </main>
   <footer class="footer">
     <div class="wide">
-      <p>Renaissance is the hub for learning, studying, teaching, and showing AI work in 2027.</p>
-      <p class="quiet">Courses, mini courses, seminar, reading, notes, showcase, and later problems, research, and experiments.</p>
+      <p>Renaissance. Self-study, seminar, writing, and public work on AI in 2027.</p>
+      <p class="quiet">Courses, mini courses, areas, seminar, reading, notes, showcase, and later rooms.</p>
     </div>
   </footer>
 </body>

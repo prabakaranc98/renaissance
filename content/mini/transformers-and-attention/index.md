@@ -10,7 +10,7 @@ This mini course exists because Deep Learning and RL now depends on transformers
 
 ## Why this is a mini course
 
-The spine course asks how deep learning and RL evolved. It should not stop for a full architecture course. This sitting is the short path into the substrate.
+The spine course asks how deep learning and RL evolved. This sitting is the short path into the substrate.
 
 ## One sitting
 
