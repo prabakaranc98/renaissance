@@ -29,5 +29,5 @@ Deep learning and RL papers speak in vectors, expectations, gradients, and objec
 - Deep Learning and RL uses this language constantly.
 - Systems for AI needs enough math to read a complexity or memory argument.
 - Verification and Formalization needs precise statements.
-- Swarms and Mechanism Design needs probability and incentives, not only networks.
-- Complexity Science and Emergence needs the language of dynamics and uncertainty.
+- Swarms, Mechanism Design, and Emergence needs probability, incentives, and dynamics, not only networks.
+- AI Safety and Interpretability needs objectives, directions, and features.

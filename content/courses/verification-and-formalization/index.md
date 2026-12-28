@@ -29,5 +29,5 @@ Frontier systems are easy to demo and hard to trust. A reward can be hacked. A s
 - Deep Learning and RL produces the systems that need checking.
 - Math for AI supplies the language of precise statements.
 - Systems for AI decides whether a check can actually be run.
-- Swarms and Mechanism Design shows how agents exploit the gap between a rule and its intent.
-- Complexity Science and Emergence asks which claims about a large system can actually be checked.
+- Swarms, Mechanism Design, and Emergence shows how agents exploit the gap between a rule and its intent.
+- AI Safety and Interpretability asks what harm is possible, and whether the inside of the model can be read.

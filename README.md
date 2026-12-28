@@ -10,8 +10,8 @@ The personal curriculum is not copied here.
 2. Math for AI
 3. Verification and Formalization in AI
 4. Systems for AI
-5. Swarms and Mechanism Design
-6. Complexity Science and Emergence
+5. Swarms, Mechanism Design, and Emergence
+6. AI Safety and Interpretability
 
 Each course has an overview and a week-one self-lecture of about 3 hours 30 minutes. Deep Learning and RL is the course in active study.
 

@@ -30,11 +30,13 @@ This is not the personal library. It is the working set for the six courses and 
 
 - [FlashAttention](https://arxiv.org/abs/2205.14135). Dao et al., 2022. Why memory movement, not only FLOPs, decides what a model can do.
 
-## Swarms and Mechanism Design
+## Swarms, Mechanism Design, and Emergence
 
 - [Flocks, Herds, and Schools](https://red3d.com/cwr/papers/1987/boids.html). Reynolds, 1987. Local rules that produce flocking.
 - [CS364A lecture notes](https://timroughgarden.org/f13/f13.html). Roughgarden. Mechanism design and the price of anarchy.
-
-## Complexity Science and Emergence
-
 - [Introduction to Complexity](https://www.complexityexplorer.org/courses/165-introduction-to-complexity). Mitchell, Santa Fe Institute. A first map of complex systems.
+
+## AI Safety and Interpretability
+
+- [Concrete Problems in AI Safety](https://arxiv.org/abs/1606.06565). Amodei et al., 2016. Accident risk: side effects, reward hacking, oversight, exploration, and shift.
+- [Zoom In: An Introduction to Circuits](https://distill.pub/2020/circuits/zoom-in/). Olah et al., 2020. Features and circuits as units of interpretability.

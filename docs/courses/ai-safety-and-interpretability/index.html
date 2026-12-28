@@ -3,8 +3,8 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Complexity Science and Emergence · Renaissance</title>
-  <meta name="description" content="Wholes whose behavior is not a simple sum of the parts.">
+  <title>AI Safety and Interpretability · Renaissance</title>
+  <meta name="description" content="How to ask whether a system is safe, and what it is doing inside.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700&family=Newsreader:opsz,wght@6..72,400;6..72,600&family=Young+Serif&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
@@ -35,30 +35,30 @@
     <article class="split-m piece">
       <p class="kicker">Course 6 · course · 27 Dec 2026</p>
       <header class="head">
-        <h1>Complexity Science and Emergence</h1>
-        <p class="lede">Wholes whose behavior is not a simple sum of the parts.</p>
+        <h1>AI Safety and Interpretability</h1>
+        <p class="lede">How to ask whether a system is safe, and what it is doing inside.</p>
       </header>
       <div class="body">
-        <p>This course is about large systems whose behavior cannot be read off a single component. Complexity science studies those wholes. Emergence is the name for behavior that appears at the level of the system and is not present in one part alone.</p>
+        <p>Safety asks whether a system can cause unintended harm, even when it is optimizing the objective it was given. Interpretability asks whether we can say what the system is using to produce its behavior.</p>
 <h2 id="why-this-course-belongs-here">Why this course belongs here</h2>
-<p>A model, an agent, or a training run is often studied as one object. Frontier AI also produces systems of many parts: data, tools, users, and other models. Some of the important behavior shows up only at that larger scale. This course is the language for those wholes.</p>
+<p>A model can score well and still pursue the wrong thing. A check can pass and still miss the mechanism. This course sits beside verification: verification asks whether a claim is true, and safety and interpretability ask what harm is possible and whether the inside of the model can be read.</p>
 <h2 id="arc">Arc</h2>
 <ol>
-<li>What a complex system is, and what it is not.</li>
-<li>Dynamics, feedback, and self-organization.</li>
-<li>Emergence without treating the word as a shrug.</li>
-<li>Adaptive systems, and why prediction gets hard.</li>
-<li>What can be observed in large AI systems, and what cannot yet be explained.</li>
+<li>Accidents: wrong objectives, side effects, and reward hacking.</li>
+<li>Oversight, exploration, and distribution shift.</li>
+<li>Features, circuits, and what a neuron or direction is doing.</li>
+<li>Polysemanticity, superposition, and why a single neuron is often the wrong unit.</li>
+<li>What interpretability can support in a safety claim, and what it cannot yet settle.</li>
 </ol>
 <h2 id="week-one">Week one</h2>
-<p><a href="../../courses/complexity-science-and-emergence/week-1/">Week one</a> covers what complexity is, what emergence means, and why a large AI system is not just one component repeated.</p>
+<p><a href="../../courses/ai-safety-and-interpretability/week-1/">Week one</a> separates a safe-looking score from a safety claim, and asks what it would mean to read one piece of a model.</p>
 <h2 id="connections">Connections</h2>
 <ul>
-<li>Deep Learning and RL supplies systems whose behavior has to be read at more than one scale.</li>
-<li>Math for AI supplies the language of dynamics and uncertainty.</li>
-<li>Verification asks which claims about a large system can actually be checked.</li>
-<li>Systems for AI decides whether the whole can be run and measured.</li>
-<li>Swarms and Mechanism Design studies agents and rules. This course studies the wholes those interactions can produce.</li>
+<li>Deep Learning and RL produces the systems whose objectives and internals have to be examined.</li>
+<li>Math for AI supplies the language of objectives, directions, and features.</li>
+<li>Verification and Formalization asks how a safety claim would be specified and checked.</li>
+<li>Systems for AI decides whether an oversight or interpretability check can actually be run.</li>
+<li>Swarms, Mechanism Design, and Emergence asks how harm and unread behavior can appear only when many parts interact.</li>
 </ul>
       </div>
     </article>

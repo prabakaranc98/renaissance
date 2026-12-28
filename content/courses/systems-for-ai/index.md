@@ -29,5 +29,5 @@ Deep learning and RL now happen at a scale where systems choices change the scie
 - Deep Learning and RL supplies the workloads.
 - Math for AI helps read complexity and memory arguments.
 - Verification asks whether a speedup preserved the model's behavior.
-- Swarms and Mechanism Design appears later, when many agents or users share a system.
-- Complexity Science and Emergence asks whether the whole can be run and measured.
+- Swarms, Mechanism Design, and Emergence appears later, when many agents or users share a system.
+- AI Safety and Interpretability needs systems that can actually run an oversight or interpretability check.

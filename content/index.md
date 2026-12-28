@@ -33,11 +33,11 @@ A week is about 3 hours 30 minutes of self-lecturing. The test is simple: can th
   <li><a href="/courses/math-for-ai/">Math for AI</a><span>The mathematics needed to read and reason about modern learning systems.</span></li>
   <li><a href="/courses/verification-and-formalization/">Verification and Formalization in AI</a><span>How to make a claim precise, and how to know a system did what it should.</span></li>
   <li><a href="/courses/systems-for-ai/">Systems for AI</a><span>Compute, memory, training, serving, and the cost of a real run.</span></li>
-  <li><a href="/courses/swarms-and-mechanism-design/">Swarms and Mechanism Design</a><span>Local rules, many agents, and the incentives that decide what they do.</span></li>
-  <li><a href="/courses/complexity-science-and-emergence/">Complexity Science and Emergence</a><span>Wholes whose behavior is not a simple sum of the parts.</span></li>
+  <li><a href="/courses/swarms-mechanism-design-emergence/">Swarms, Mechanism Design, and Emergence</a><span>Local rules, incentives, and wholes whose behavior is not a simple sum of the parts.</span></li>
+  <li><a href="/courses/ai-safety-and-interpretability/">AI Safety and Interpretability</a><span>How to ask whether a system is safe, and what it is doing inside.</span></li>
 </ul>
 
-No course stands alone. Math is the language. Systems set the cost. Verification asks whether a claim is true. Swarms and mechanism design ask what happens when many agents meet. Complexity asks what appears only in the whole. Deep Learning and RL is where those questions become learning systems that act.
+No course stands alone. Math is the language. Systems set the cost. Verification asks whether a claim is true. Swarms, mechanism design, and emergence ask what appears when many parts interact. Safety and interpretability ask whether the system is safe, and what it is doing inside. Deep Learning and RL is where those questions become learning systems that act.
 
 ## In focus now
 

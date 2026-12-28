@@ -15,8 +15,8 @@ The courses are separate so study can stay slow. They are not separate subjects.
   <li><a href="/courses/math-for-ai/">Math for AI</a><span>Ready to study next.</span></li>
   <li><a href="/courses/verification-and-formalization/">Verification and Formalization in AI</a><span>Ready to study next.</span></li>
   <li><a href="/courses/systems-for-ai/">Systems for AI</a><span>Ready to study next.</span></li>
-  <li><a href="/courses/swarms-and-mechanism-design/">Swarms and Mechanism Design</a><span>Ready to study next.</span></li>
-  <li><a href="/courses/complexity-science-and-emergence/">Complexity Science and Emergence</a><span>Ready to study next.</span></li>
+  <li><a href="/courses/swarms-mechanism-design-emergence/">Swarms, Mechanism Design, and Emergence</a><span>Ready to study next.</span></li>
+  <li><a href="/courses/ai-safety-and-interpretability/">AI Safety and Interpretability</a><span>Ready to study next.</span></li>
 </ul>
 
 ## How they meet
@@ -24,8 +24,8 @@ The courses are separate so study can stay slow. They are not separate subjects.
 - Math for AI is the language under the other courses.
 - Systems for AI decides whether a method can actually be run and measured.
 - Verification and Formalization asks whether a reported result is a real claim.
-- Swarms and Mechanism Design asks what changes when many agents and rules interact.
-- Complexity Science and Emergence asks what behavior belongs to the whole.
+- Swarms, Mechanism Design, and Emergence asks what appears when many agents, rules, and parts interact.
+- AI Safety and Interpretability asks whether a system is safe, and what it is doing inside.
 - Deep Learning and RL is where those questions show up as systems that learn and act.
 
 Paper reading that cuts across the courses lives in the [seminar](/seminar/).
